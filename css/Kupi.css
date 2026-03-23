@@ -1,0 +1,107 @@
+body {
+  background: linear-gradient(135deg, #d21010 0%, #000000 100%);
+  color: #f5f5f5;
+  font-family: 'Georgia', serif;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.DesnaKartica {
+  background-color: rgba(0, 0, 0, 0.8);
+  padding: 30px 30px 10px 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+  width: 100%;
+  max-width: 400px;
+  margin-left: 10px;
+}
+
+.LijevaKartica {
+  background-color: rgba(0, 0, 0, 0.8);
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+  width: 100%;
+  max-width: 400px;
+  margin-left: 10px;
+  height: auto;
+}
+
+main {
+  display: flex;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+footer {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #f5f5f5;
+  text-align: center;
+}
+
+footer p {
+  padding: 10px;
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+.SacuvajKarticu {
+  align-self: center;
+  margin-top: 10px;
+}
+
+.checkbox-Cuvanje {
+  appearance: none;
+  /* Uklanja podrazumevani izgled */
+  width: 15px;
+  height: 15px;
+  border: 2px solid red;
+  border-radius: 4px;
+  background-color: white;
+  cursor: pointer;
+  position: relative;
+}
+
+.checkbox-Cuvanje:checked {
+  background-color: red;
+  border: 2px solid darkred;
+}
+
+.checkbox-Cuvanje:checked::after {
+  content: "✔";
+  color: white;
+  font-size: 16px;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.SlikaKartice {
+  width: 50%;
+  display: block;
+  margin: 0 auto;
+
+}
+
+.dugmici {
+  display: flex;
+  flex-direction: row;
+}
+
+.button-PlatiKarticom {
+  width: 180%;
+}
+
+#DugmeZaOdustajanje {
+  margin-top: 20px;
+}
+
+.dugmici {
+  margin-bottom: 20px;
+}

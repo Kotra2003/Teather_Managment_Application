@@ -1,0 +1,15 @@
+Uloga - Korisnik:
+Korisničko ime: Aleksa03@
+Šifra: Aleksa03@
+
+------------------------------------------------------------------------------------------------------------
+Napomena: Moderator i Administrator se prijavljuju preko drugačije stranice za prijavu. Kada se udje na stranicu za prijavu na dnu će biti link za prijavu zapolenoh
+
+Uloga - Moderator:
+Korisničko ime: Petar03@
+Šifra: Petar03@
+
+Uloga - Administrator:
+Korisničko ime: Admin03@
+Šifra: Admin03@
+

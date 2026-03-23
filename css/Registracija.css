@@ -1,0 +1,159 @@
+/* Opšti stil za sve ekrane */
+body {
+    background: linear-gradient(135deg, #d21010 0%, #000000 100%);
+    color: #f5f5f5;
+    font-family: 'Georgia', serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Stil za glavni kontejner */
+main {
+    background-color: #000000cc;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px #00000099;
+    width: 100%;
+    max-width: 400px; /* Za šire ekrane, maksimalna širina 400px */
+}
+
+/* Forma */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+footer {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #f5f5f5;
+    text-align: center;
+}
+
+footer p {
+    text-align: center;
+    padding: 10px;
+    background-color: #00000099;
+}
+
+/* --- Za ekran veći od 1536px x 703px --- */
+@media (min-width: 1700px) and (min-height: 900px) {
+    body {
+        background: linear-gradient(135deg, #d21010 0%, #000000 100%);
+        color: #f5f5f5;
+        font-family: 'Georgia', serif;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    main {
+        background-color: #000000cc;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 10px 30px #00000099;
+        width: 100%;
+        max-width: 400px;
+    }
+
+    form {
+        display: flex;
+        flex-direction: column;
+    }
+
+    footer {
+        margin-top: 20px;
+        font-size: 14px;
+        color: #f5f5f5;
+    }
+
+    footer p {
+        text-align: center;
+        padding: 10px;
+        background-color: #00000099;
+    }
+
+    /* Dugmadi postavljeni vertikalno */
+    .form-buttons {
+        display: flex;
+        flex-direction: column; /* Dugmadi postavljeni jedno ispod drugog */
+        gap: 10px; /* Razmak između dugmadi */
+    }
+
+    .form-buttons button {
+        width: 100%; /* Dugmadi u punoj širini */
+    }
+
+    /* Link centriran ispod dugmadi */
+    .form-links {
+        text-align: center;
+        margin-top: 15px; /* Razmak između dugmadi i linka */
+    }
+}
+
+/* --- Za ekran manji od 1536px x 703px --- */
+@media (max-width: 1600px) and (max-height: 800px) {
+    main {
+        max-width: 600px; /* Širi kontejner za bolji raspored */
+    }
+
+    .form-container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 15px;
+    }
+
+    .form-container .mb-3 {
+        width: 48%; /* Input polja u dve kolone */
+    }
+
+    .form-buttons {
+        display: flex;
+        flex-direction: row; /* Dugmadi postavljeni horizontalno */
+        justify-content: space-between;
+        gap: 10px; /* Razmak između dugmadi */
+    }
+
+    .form-buttons button {
+        width: 48%; /* Dugmadi sa razmakom u horizontalnom redu */
+    }
+
+    /* Link centriran ispod dugmadi */
+    .form-links {
+        text-align: center;
+        margin-top: 15px; /* Razmak između dugmadi i linka */
+    }
+
+    .form-footer {
+        margin-top: 20px;
+    }
+}
+
+/* --- DIZAJN ZA MANJE EKRANE --- */
+@media (max-width: 700px) {
+    .form-container {
+        flex-direction: column;
+    }
+
+    .form-container .mb-3 {
+        width: 100%;
+    }
+
+    .form-buttons {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .form-buttons button {
+        width: 100%;
+    }
+
+    .form-links {
+        text-align: center;
+        margin-top: 15px; /* Razmak između dugmadi i linka */
+    }
+}

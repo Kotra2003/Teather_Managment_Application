@@ -1,0 +1,49 @@
+<?php
+    require "konekcija.php";
+    
+
+    $PredstavaID = $_POST["PredstavaID"];
+    $KorisnikID = $_POST["KorisnikID"];
+    $Sjediste = $_POST["Sjediste"];
+    $Naziv = $_POST["Naziv"];
+
+    $Unos = "INSERT INTO rezervacija (`RezervacijaID`, `PredstavaID`, `KorisnikID`, `Sjediste`) 
+    VALUES (NULL, '" . $PredstavaID . "', '" . $KorisnikID . "','" . $Sjediste . "')";
+    $mysqli->query($Unos);
+
+    ?>
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Najbolje i najnovije predstave svih žanrova!">
+    <meta name="keywords" content="Pozorište | Banjaluka | gpj | Jazavac | Predstave">
+    <meta name="author" content="Aleksa Kotroman | aleksa.kotroman03@gmail.com">
+    <link rel="stylesheet" href="../css/Poruke.css">
+    <title>Rezervacija</title>
+    </head>
+    <body>
+        <div class="UspjehPoruka">
+            <h1>
+                Uspješno ste rezervisali kartu!<br>
+                Naziv predstave: "<?php echo $Naziv?>" <br>
+                Sjedište: <?php echo $Sjediste?>
+            </h1>
+        </div>
+    </body>
+    <script>
+        function povratak() {
+            window.location.href = "SveKorisnik.php";
+        }
+
+        document.body.addEventListener("click", povratak);
+        
+        setTimeout(function(){
+            window.location.href = "SveKorisnik.php";
+        }, 3000);
+    </script>
+    </html>   
+    <?php
+?>
+

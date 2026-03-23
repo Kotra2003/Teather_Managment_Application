@@ -1,0 +1,114 @@
+.card {
+    background-color: #130c07d9;
+    color: #ffffff;
+    border: 1px solid #501e1ecc;
+    width: 100vh;
+    height: 80vh;
+}
+
+
+input{
+    width: 30%;
+    height: 40px;
+    margin-bottom: 10px;
+    border: 3px solid #000000;
+    font-size: medium;
+    border-radius: 10px;
+    background-color: #871e1e88;
+    color: white;
+}
+
+.nav-link{
+    color: white;
+}
+.nav-link:hover{
+    color: #ff0000;
+}
+
+select {
+    width: 150px; 
+    background-color: #b81818; 
+    border: 2px solid #c41f1f; 
+    padding: 5px;
+    border-radius: 5px; 
+    font-size: 16px; 
+    height: 50px;
+    color: #ffffff; 
+}
+
+select option {
+    background-color: #c41f1f; 
+    color: #ffffff; 
+}
+
+.NaslovKartice{
+    color: #ffffff;
+}
+.Informacije{
+    background-color: white;
+    width: 60%;
+    color: #000000;
+    height: 60px;
+    display: flex;
+    margin-bottom: 20px;
+    border: 2px solid #000000;
+    border-radius: 10px;
+    padding: 20px;
+}
+.Informacije button{
+    width: 30%;
+}
+
+body {
+    background: linear-gradient(135deg, #d21010 0%, #000000 100%); 
+    color: #f5f5f5; 
+    font-family: 'Georgia', serif; 
+    height: 100vh;
+    display: flex;
+    justify-content: center; 
+    align-items: center; 
+}
+
+.Select-RucniOdabir{
+    font-size: 20px;
+    width: 70%;
+    margin-bottom: 20px;
+}
+.Unos{
+    font-size: 20px;
+}
+#Button-RucniUnosRezervacije{
+    margin-top: 150px;
+    width: 100%;
+}
+
+.Informacije:hover {
+    transform: scale(1.1);
+    box-shadow: 15px 15px 15px rgba(0, 0, 0, 0.3);
+}
+/* Stil za standardne ekrane */
+.card {
+    background-color: #130c07d9;
+    color: #ffffff;
+    border: 1px solid #501e1ecc;
+    width: 100vh;
+    height: 80vh;
+}
+
+
+/* Za ekran od 1536px x 697px ili manji */
+@media (max-width: 1700px ) and (max-height: 900px) {
+    .Select-RucniOdabir{
+        font-size: 15px;
+        width: 50%;
+        margin-bottom: 20px;
+        height: 40px;
+    }
+    .Unos{
+        font-size: 15px;
+    }
+    #Button-RucniUnosRezervacije{
+        margin-top: 10px;
+        width: 100%;
+    }
+}

@@ -1,0 +1,79 @@
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;  /* Uklanja padding */
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+    min-height: 0; /* Sprečava nepredviđeno rastezanje */
+}
+
+.kartice-slike img {
+    width: 100%;
+    height: auto;
+    max-height: 200px;
+    object-fit: cover;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 0;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+body {
+    background: linear-gradient(135deg, black 0%,black 60%, black 100%);
+    color: #f5f5f5;
+    font-family: 'Georgia', serif;
+    background-image: url('../images/ZavjesePozadina.jpg'); 
+    background-size: cover; 
+    background-position: center center; 
+    background-repeat: no-repeat; 
+    background-attachment: fixed; 
+    height: 100%;
+}
+
+article {
+    margin-bottom: 30px;
+}
+.navbar {
+    background-color: rgba(60, 40, 20, 0.85);
+    border-bottom: 2px solid rgba(255, 0, 0, 0.6);
+}
+
+.navbar .nav-link:hover {
+    background-color: white;
+    color: black;
+}
+
+.navbar .dropdown-item:hover {
+    background-color: white;
+    color: black;
+}
+
+.card {
+    background-color: rgba(19, 12, 7, 0.85);
+    color: white;
+    border: 1px solid rgba(80, 30, 30, 0.8);   
+}
+
+footer {
+    padding: 1rem;
+    background-color: rgba(0, 0, 0, 0.5);
+    text-align: center;
+}
+
+.galrija-slike{
+    width:300px;
+    border-radius: 35px;
+}
+a{
+    text-decoration: none;
+    color: #ffffff;
+}
+a:hover{
+    color: #b90000;
+}
